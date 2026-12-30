@@ -2,8 +2,8 @@ class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
         unordered_map<string,int> mp;
-        for(auto s: arr){
-            mp[s]++;
+        for(int i =0;i<arr.size();i++){
+            mp[arr[i]]++;
         }
         int z=0;
         for(int i=0;i<arr.size();i++){
